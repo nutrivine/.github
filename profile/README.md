@@ -13,10 +13,6 @@ Nutrivine grew from there.”*
 Nutrivine is a food diary for iPhone and Android that shows what is really in your food: calories and macros, and every vitamin, mineral and fatty acid too. Take a photo, scan the pack or just say it. Your goals fit your body and your stage of life.
 
 <p align="center">
-  <img src="screenshots/know-what-you-eat.webp" width="98%" alt="A table with bowls of fresh food and the words: Know what you eat." />
-</p>
-
-<p align="center">
   <img src="screenshots/photo.webp" width="24%" alt="Snap it. See what's inside. A photo of a meal with its calories, protein, carbs and fat." />
   <img src="screenshots/nutrients.webp" width="24%" alt="60+ nutrients. Not just calories. Vitamins of the day with their amounts." />
   <img src="screenshots/ask.webp" width="24%" alt="Ask what to eat tonight. The AI suggests a dinner that fits the day." />
